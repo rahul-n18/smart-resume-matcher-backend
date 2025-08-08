@@ -1,5 +1,15 @@
 # Resume-Job Description Match Backend
 
+## Introduction:
+
+I created a chrome extension that can Analyze your resume and the help you improve key things comparing with Job description:
+Link: https://chromewebstore.google.com/detail/ebgnaogdbghninpjmgnbgcnglolpngce?utm_source=item-share-cb
+
+<img width="800" height="600" alt="ss2" src="https://github.com/user-attachments/assets/5f025622-666e-47af-85e0-70d552db3b0f" />
+<img width="800" height="600" alt="ss3" src="https://github.com/user-attachments/assets/f327f90a-5a73-4c18-9921-f6b400a9260e" />
+
+For complete transparency, I’ve also made the backend open source so here is the backend repo :)
+
 A secure FastAPI backend service that analyzes the compatibility between resumes and job descriptions using TF-IDF vectorization and cosine similarity.
 
 ## 🔒 Privacy & Security
