@@ -1,0 +1,8 @@
+fastapi==0.110.2  # Pin to latest stable as of 2024-06
+uvicorn==0.29.0  # Pin to latest stable as of 2024-06
+scikit-learn==1.4.2  # Pin to latest stable as of 2024-06
+nltk==3.8.1  # Pin to latest stable as of 2024-06
+pip-audit==2.7.2  # For dependency vulnerability scanning
+slowapi==0.1.8  # For FastAPI rate limiting
+
+# To check for vulnerabilities, run: pip-audit
